@@ -160,13 +160,15 @@ a{color:inherit}
 /* ---------- brand lockup (BIALLA wordmark + VINEYARDS) ---------- */
 /* VINEYARDS uses the footer .footer__brand face (Cormorant Garamond 600).
    Ink is aligned to the wordmark's first I (x=281/1452) through the second L
-   (x=1152/1452). Font-size and margin-left are percentages of the wordmark
-   width (cqw) so the span holds on mobile. Left-aligned so trailing
-   letter-spacing does not shift the word. */
+   (x=1152/1452). Font-size, margin-left, and the BIALLA–VINEYARDS gap
+   (margin-top) are percentages of the wordmark width (cqw) so they hold
+   on mobile. The top gap is set to match the ink gap from the bottom of
+   VINEYARDS to the top of the flourish's central swirl. Left-aligned so
+   trailing letter-spacing does not shift the word. */
 .brand{display:inline-flex;flex-direction:column;align-items:stretch;text-decoration:none;color:#000;container-type:inline-size}
 .brand img,.brand__wordmark{width:100%;height:auto;margin:0;display:block}
 .brand__vineyards,.hero__vineyards{
-  display:block;align-self:flex-start;margin:.22em 0 0 19.404%;padding:0;
+  display:block;align-self:flex-start;margin:4.576cqw 0 0 19.404%;padding:0;
   width:max-content;font-family:var(--serif);font-weight:600;
   font-size:8.997cqw;line-height:1;color:#000;
   letter-spacing:.16em;text-indent:0;text-align:left;

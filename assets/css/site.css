@@ -28,7 +28,7 @@ a{color:inherit}
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
   text-align:center;padding:72px 24px 96px;position:relative}
 .hero__sketch{width:min(560px,86vw);height:auto;margin:0 auto 30px;opacity:.95}
-.hero__brand{width:min(520px,80vw);margin:0 auto;display:flex;flex-direction:column;align-items:center;container-type:inline-size}
+.hero__brand{width:min(520px,80vw);margin:0 auto;display:flex;flex-direction:column;align-items:stretch;container-type:inline-size}
 .hero__wordmark{width:100%;height:auto;margin:0}
 .hero__flourish{width:min(420px,66vw);margin:20px auto 22px}
 .hero__script{width:min(190px,44vw);height:auto;margin:0 auto}
@@ -158,12 +158,17 @@ a{color:inherit}
 @media (max-width:600px){.footer__links{gap:6px 18px}.footer__contact .sep{display:block;height:0;overflow:hidden}}
 
 /* ---------- brand lockup (BIALLA wordmark + VINEYARDS) ---------- */
-.brand{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:#000;container-type:inline-size}
+/* VINEYARDS uses the footer .footer__brand face (Cormorant Garamond 600).
+   Ink is aligned to the wordmark's first I (x=281/1452) through the second L
+   (x=1152/1452). Font-size and margin-left are percentages of the wordmark
+   width (cqw) so the span holds on mobile. Left-aligned so trailing
+   letter-spacing does not shift the word. */
+.brand{display:inline-flex;flex-direction:column;align-items:stretch;text-decoration:none;color:#000;container-type:inline-size}
 .brand img,.brand__wordmark{width:100%;height:auto;margin:0;display:block}
 .brand__vineyards,.hero__vineyards{
-  display:block;margin:.28em 0 0;padding:0;width:100%;
-  font-family:'Cinzel','Times New Roman',Times,serif;font-weight:400;
-  font-size:16px;font-size:8.36cqw;line-height:1;color:#000;
-  letter-spacing:.50em;text-indent:.50em;text-align:center;
+  display:block;align-self:flex-start;margin:.22em 0 0 19.404%;padding:0;
+  width:max-content;font-family:var(--serif);font-weight:600;
+  font-size:8.997cqw;line-height:1;color:#000;
+  letter-spacing:.16em;text-indent:0;text-align:left;
   text-transform:uppercase;white-space:nowrap}
 .legal-top .brand{width:200px}

@@ -28,8 +28,9 @@ a{color:inherit}
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
   text-align:center;padding:72px 24px 96px;position:relative}
 .hero__sketch{width:min(560px,86vw);height:auto;margin:0 auto 30px;opacity:.95}
-.hero__wordmark{width:min(520px,80vw);height:auto;margin:0 auto}
-.hero__flourish{width:min(420px,66vw);margin:26px auto 22px}
+.hero__brand{width:min(520px,80vw);margin:0 auto;display:flex;flex-direction:column;align-items:center;container-type:inline-size}
+.hero__wordmark{width:100%;height:auto;margin:0}
+.hero__flourish{width:min(420px,66vw);margin:20px auto 22px}
 .hero__script{width:min(190px,44vw);height:auto;margin:0 auto}
 .hero__cta{margin-top:46px;display:inline-flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:600;
   font-size:13px;letter-spacing:.34em;text-transform:uppercase;text-decoration:none;color:var(--black);
@@ -103,8 +104,7 @@ a{color:inherit}
 
 /* ---------- legal pages ---------- */
 .legal-top{text-align:center;padding:54px 24px 0}
-.legal-top a{display:inline-block}
-.legal-top img{width:200px;height:auto}
+.legal-top a{display:inline-flex}
 .legal{max-width:760px;margin:0 auto;padding:40px 24px 110px}
 .legal h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,48px);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:10px 0 6px;color:var(--black)}
 .legal .effective{text-align:center;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0}
@@ -154,4 +154,16 @@ a{color:inherit}
 .legal address{font-style:normal}
 .notfound{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 24px}
 .notfound img.wm{width:min(320px,70%);height:auto;margin:0 auto 30px}
+.notfound .brand{width:min(320px,70%);margin:0 auto 30px}
 @media (max-width:600px){.footer__links{gap:6px 18px}.footer__contact .sep{display:block;height:0;overflow:hidden}}
+
+/* ---------- brand lockup (BIALLA wordmark + VINEYARDS) ---------- */
+.brand{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:#000;container-type:inline-size}
+.brand img,.brand__wordmark{width:100%;height:auto;margin:0;display:block}
+.brand__vineyards,.hero__vineyards{
+  display:block;margin:.28em 0 0;padding:0;width:100%;
+  font-family:'Cinzel','Times New Roman',Times,serif;font-weight:400;
+  font-size:16px;font-size:8.36cqw;line-height:1;color:#000;
+  letter-spacing:.50em;text-indent:.50em;text-align:center;
+  text-transform:uppercase;white-space:nowrap}
+.legal-top .brand{width:200px}
